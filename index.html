@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VELORA | Swiss Haute Horlogerie & Timeless Engineering</title>
+    <meta name="description" content="Discover VELORA, a fusion of Swiss mechanical precision and futuristic luxury design. Experience handcrafted skeleton movements, Grade 5 Titanium casings, and limited edition masterpieces.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Outfit:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- PREMIUM LOADING OVERLAY -->
+    <div id="loader" class="loader-overlay">
+        <div class="loader-content">
+            <h1 class="loader-logo">VELORA</h1>
+            <div class="loader-bar-container">
+                <div class="loader-bar"></div>
+            </div>
+            <p class="loader-text">Swiss Horology • Calibre Precision</p>
+        </div>
+    </div>
+
+    <!-- HEADER / STICKY NAVBAR -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" id="navLogo">VELORA</a>
+            
+            <nav class="nav-links" id="navLinks">
+                <a href="#hero" class="nav-link">Home</a>
+                <a href="#collections" class="nav-link">Collections</a>
+                <a href="#parallax-showcase" class="nav-link">Heritage</a>
+                <a href="#materials" class="nav-link">Technology</a>
+                <a href="#limited-edition" class="nav-link">Limited Editions</a>
+                <a href="#faq" class="nav-link">Support</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="nav-btn-icon" id="searchBtn" aria-label="Search Collection">
+                    <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                </button>
+                <button class="nav-btn-icon" id="cartToggle" aria-label="Open Cart">
+                    <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+                <button class="nav-btn-icon mobile-menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                    <span class="bar bar-1"></span>
+                    <span class="bar bar-2"></span>
+                    <span class="bar bar-3"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MOBILE NAVIGATION MENU -->
+    <div class="mobile-nav" id="mobileNav">
+        <div class="mobile-nav-content">
+            <a href="#hero" class="mobile-nav-link">Home</a>
+            <a href="#collections" class="mobile-nav-link">Collections</a>
+            <a href="#parallax-showcase" class="mobile-nav-link">Heritage</a>
+            <a href="#materials" class="mobile-nav-link">Technology</a>
+            <a href="#limited-edition" class="mobile-nav-link">Limited Editions</a>
+            <a href="#faq" class="mobile-nav-link">Support</a>
+            <button class="btn btn-primary btn-block" id="bookViewingBtnMobile">Book Private Viewing</button>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- 2. CINEMATIC HERO SECTION -->
+        <section id="hero" class="hero-section">
+            <div class="hero-background-gradient"></div>
+            <div class="container hero-container">
+                <div class="hero-text-content">
+                    <span class="hero-subtitle scroll-reveal-fade">VELORA MASTERPIECE</span>
+                    <h1 class="hero-title scroll-reveal-up">THE ART OF <br><span class="accent-text">TIMELUXE</span></h1>
+                    <p class="hero-description scroll-reveal-up delay-1">Engineered beyond the standard of traditional Swiss watchmaking. Grade 5 titanium, hand-skeletonized tourbillon movement, and timeless aesthetic details.</p>
+                    <div class="hero-actions scroll-reveal-up delay-2">
+                        <a href="#collections" class="btn btn-primary">Explore Collection</a>
+                        <a href="#spotlight" class="btn btn-secondary">Discover Bestseller</a>
+                    </div>
+                </div>
+                
+                <div class="hero-image-container scroll-reveal-fade">
+                    <img src="assets/hero_watch.png" alt="VELORA Skeleton Tourbillon Watch" class="hero-watch-img" id="heroWatchImg">
+                    <div class="hero-watch-shadow"></div>
+                    <div class="glow-orb"></div>
+                </div>
+            </div>
+            
+            <a href="#trust" class="scroll-indicator" aria-label="Scroll down">
+                <span class="mouse">
+                    <span class="wheel"></span>
+                </span>
+                <span class="scroll-text">Discover Velora</span>
+            </a>
+        </section>
+
+        <!-- 3. TRUST SECTION -->
+        <section id="trust" class="trust-section">
+            <div class="container">
+                <div class="trust-grid">
+                    <div class="trust-card scroll-reveal-up">
+                        <h2 class="trust-number">150+</h2>
+                        <h3 class="trust-title">Years of Heritage</h3>
+                        <p class="trust-desc">Swiss pedigree of chronometer innovation and precision craftsmanship.</p>
+                    </div>
+                    <div class="trust-card scroll-reveal-up delay-1">
+                        <h2 class="trust-number">100%</h2>
+                        <h3 class="trust-title">Swiss Mechanical</h3>
+                        <p class="trust-desc">COSC certified mechanical movements hand-assembled in Geneva.</p>
+                    </div>
+                    <div class="trust-card scroll-reveal-up delay-2">
+                        <h2 class="trust-number">Grade 5</h2>
+                        <h3 class="trust-title">Titanium Body</h3>
+                        <p class="trust-desc">Aerospace materials offering maximum strength at half the weight of steel.</p>
+                    </div>
+                    <div class="trust-card scroll-reveal-up delay-3">
+                        <h2 class="trust-number">5,000</h2>
+                        <h3 class="trust-title">Pieces Per Year</h3>
+                        <p class="trust-desc">Strictly limited annual production numbers to preserve absolute exclusivity.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. FEATURED WATCH COLLECTION -->
+        <section id="collections" class="collections-section">
+            <div class="container">
+                <div class="section-header scroll-reveal-up">
+                    <span class="section-subtitle">EXQUISITE CRAFT</span>
+                    <h2 class="section-title">THE CURATED COLLECTIONS</h2>
+                    <p class="section-description">Every watch is a statement of identity. Select a configuration refined for your legacy.</p>
+                </div>
+                
+                <div class="collections-grid">
+                    <!-- Card 1 -->
+                    <div class="product-card scroll-reveal-up" data-id="chrono-titanium" data-name="VELORA Chrono-Titanium" data-price="12500" data-img="assets/collection_chronograph.png" data-desc="A modern, high-performance racing chronograph utilizing Grade 5 brushed titanium and a textured carbon fiber dial. Powered by the proprietary Swiss Calibre V-22 mechanical movement.">
+                        <div class="product-img-wrapper">
+                            <img src="assets/collection_chronograph.png" alt="VELORA Chrono-Titanium" class="product-img">
+                            <div class="product-overlay">
+                                <button class="btn btn-glass quick-view-btn">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Sport / Chronograph</span>
+                            <h3 class="product-title">Chrono-Titanium</h3>
+                            <div class="product-footer">
+                                <span class="product-price">$12,500</span>
+                                <button class="add-to-cart-btn-small" aria-label="Add Chrono-Titanium to Cart">
+                                    <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="product-card scroll-reveal-up delay-1" data-id="classic-platinum" data-name="VELORA Classic Platinum" data-price="18200" data-img="assets/collection_minimalist.png" data-desc="The pinnacle of minimalist luxury. Features a polished platinum case, a hand-applied white enamel dial, and genuine alligator leather straps. Fits seamlessly beneath the cuff of bespoke tailoring.">
+                        <div class="product-img-wrapper">
+                            <img src="assets/collection_minimalist.png" alt="VELORA Classic Platinum" class="product-img">
+                            <div class="product-overlay">
+                                <button class="btn btn-glass quick-view-btn">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Minimalist / Dress</span>
+                            <h3 class="product-title">Classic Platinum</h3>
+                            <div class="product-footer">
+                                <span class="product-price">$18,200</span>
+                                <button class="add-to-cart-btn-small" aria-label="Add Classic Platinum to Cart">
+                                    <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="product-card scroll-reveal-up delay-2" data-id="sub-ceramic" data-name="VELORA Sub-Ceramic" data-price="9800" data-img="assets/collection_diver.png" data-desc="A robust luxury diver watch designed for deep exploration. Featuring a dark green unidirectional ceramic bezel, illuminated indices, and water resistance up to 300 meters.">
+                        <div class="product-img-wrapper">
+                            <img src="assets/collection_diver.png" alt="VELORA Sub-Ceramic" class="product-img">
+                            <div class="product-overlay">
+                                <button class="btn btn-glass quick-view-btn">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Marine / Diver</span>
+                            <h3 class="product-title">Sub-Ceramic</h3>
+                            <div class="product-footer">
+                                <span class="product-price">$9,800</span>
+                                <button class="add-to-cart-btn-small" aria-label="Add Sub-Ceramic to Cart">
+                                    <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="product-card scroll-reveal-up" data-id="tourbillon-skeleton" data-name="VELORA Skeleton Tourbillon" data-price="42000" data-img="assets/hero_watch.png" data-desc="A masterpiece of horological engineering. Features an entirely hand-skeletonized manual winding movement with a flying tourbillon at 6 o'clock. Enclosed in a lightweight matte black titanium frame.">
+                        <div class="product-img-wrapper">
+                            <img src="assets/hero_watch.png" alt="VELORA Skeleton Tourbillon" class="product-img">
+                            <div class="product-overlay">
+                                <button class="btn btn-glass quick-view-btn">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Skeleton / Tourbillon</span>
+                            <h3 class="product-title">Skeleton Tourbillon</h3>
+                            <div class="product-footer">
+                                <span class="product-price">$42,000</span>
+                                <button class="add-to-cart-btn-small" aria-label="Add Skeleton Tourbillon to Cart">
+                                    <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="product-card scroll-reveal-up delay-1" data-id="bestseller-gold" data-name="VELORA Gold Chrono" data-price="24500" data-img="assets/bestseller_gold.png" data-desc="The classic gold chronometer representing power and luxury. Fully solid 18K gold link bracelet paired with a contrasting obsidian-black dial and three sub-dials. Highly coveted, globally certified.">
+                        <div class="product-img-wrapper">
+                            <img src="assets/bestseller_gold.png" alt="VELORA Gold Chrono" class="product-img">
+                            <div class="product-overlay">
+                                <button class="btn btn-glass quick-view-btn">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Gold / Chronometer</span>
+                            <h3 class="product-title">Gold Chrono</h3>
+                            <div class="product-footer">
+                                <span class="product-price">$24,500</span>
+                                <button class="add-to-cart-btn-small" aria-label="Add Gold Chrono to Cart">
+                                    <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="product-card scroll-reveal-up delay-2" data-id="deepsea-blue" data-name="VELORA Ocean Diver" data-price="11200" data-img="assets/bestseller_silver.png" data-desc="Crafted for marine explorers and yachtsmen. Combines a marine steel construction with a gorgeous sunburst deep blue dial. Unidirectional rotating bezel for precision diving operations.">
+                        <div class="product-img-wrapper">
+                            <img src="assets/bestseller_silver.png" alt="VELORA Ocean Diver" class="product-img">
+                            <div class="product-overlay">
+                                <button class="btn btn-glass quick-view-btn">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Marine / Steel</span>
+                            <h3 class="product-title">Ocean Diver</h3>
+                            <div class="product-footer">
+                                <span class="product-price">$11,200</span>
+                                <button class="add-to-cart-btn-small" aria-label="Add Ocean Diver to Cart">
+                                    <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. PARALLAX SHOWCASE SECTION -->
+        <section id="parallax-showcase" class="parallax-section" style="background-image: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url('assets/parallax_watch.png');">
+            <div class="container parallax-container">
+                <div class="parallax-content scroll-reveal-up">
+                    <span class="parallax-tag">ENGINEERING EXTRAORDINARY</span>
+                    <h2 class="parallax-title">Calibre V-88: The Heart of Velora</h2>
+                    <p class="parallax-text">Our proprietary manual-wound movement represents the pinnacle of watchmaking complexity. Consisting of 238 individually hand-polished microcomponents operating at 28,800 vibrations per hour, the V-88 provides a 72-hour power reserve with flawless precision. Protected by two patents, it is a micro-universe of gold, carbon, and ruby jewels working in absolute harmony.</p>
+                    <div class="parallax-divider"></div>
+                    <div class="parallax-specs">
+                        <div class="spec-item">
+                            <span class="spec-label">JEWELS</span>
+                            <span class="spec-val">23 Jewels</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">RESERVE</span>
+                            <span class="spec-val">72 Hours</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">ACCURACY</span>
+                            <span class="spec-val">± 1 Sec/Day</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. MATERIALS & ENGINEERING SECTION -->
+        <section id="materials" class="materials-section">
+            <div class="container">
+                <div class="section-header scroll-reveal-up">
+                    <span class="section-subtitle">ADVANCED METALLURGY</span>
+                    <h2 class="section-title">ENGINEERED MATERIALS</h2>
+                    <p class="section-description">We combine aerospace-grade metallurgy with classic luxury stones to create watches that are visually breathtaking and virtually indestructible.</p>
+                </div>
+
+                <div class="materials-grid">
+                    <!-- card 1 -->
+                    <div class="material-card scroll-reveal-up" onclick="toggleMaterialExpand(this)">
+                        <div class="material-icon">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line><line x1="15" y1="3" x2="15" y2="21"></line><line x1="3" y1="9" x2="21" y2="9"></line><line x1="3" y1="15" x2="21" y2="15"></line></svg>
+                        </div>
+                        <h3 class="material-title">Grade 5 Titanium</h3>
+                        <p class="material-desc">Engineered for deep-space applications. Velora titanium contains a blend of aluminum and vanadium for double the strength of stainless steel at a fraction of the weight, featuring a beautiful matte sandblasted finish.</p>
+                        <span class="material-more-btn">Read Details <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg></span>
+                        <div class="material-detail-panel">
+                            <p><strong>Yield Strength:</strong> 880 MPa (Double that of steel)</p>
+                            <p><strong>Corrosion Resistance:</strong> Perfect, impervious to saltwater, acids, and extreme hot/cold elements.</p>
+                            <p><strong>Hypoallergenic:</strong> Bio-compatible and gentle on all skin types.</p>
+                        </div>
+                    </div>
+
+                    <!-- card 2 -->
+                    <div class="material-card scroll-reveal-up delay-1" onclick="toggleMaterialExpand(this)">
+                        <div class="material-icon">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+                        </div>
+                        <h3 class="material-title">Sapphire Crystal</h3>
+                        <p class="material-desc">Synthesized in high-pressure chambers, our watch faces are cut from solid blocks of sapphire. Only diamond exceeds its hardness, guaranteeing absolute scratch resistance and crystal clear display readability.</p>
+                        <span class="material-more-btn">Read Details <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg></span>
+                        <div class="material-detail-panel">
+                            <p><strong>Mohs Hardness:</strong> 9 out of 10 (Virtually unscratchable except by diamonds)</p>
+                            <p><strong>Anti-Reflective Coating:</strong> Triple-layered chemical coating applied to both sides for glare mitigation.</p>
+                            <p><strong>Thickness:</strong> Precision ground to 2.4mm for structural resilience.</p>
+                        </div>
+                    </div>
+
+                    <!-- card 3 -->
+                    <div class="material-card scroll-reveal-up delay-2" onclick="toggleMaterialExpand(this)">
+                        <div class="material-icon">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 8l-4 4h8z"></path></svg>
+                        </div>
+                        <h3 class="material-title">18K Solid Gold</h3>
+                        <p class="material-desc">We alloy gold in our proprietary Swiss foundry. Offering signature hues of yellow, rose, and white gold that never fade or tarnish. Beautifully heavy and highly polished to cast dazzling reflections.</p>
+                        <span class="material-more-btn">Read Details <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg></span>
+                        <div class="material-detail-panel">
+                            <p><strong>Purity:</strong> 75% Pure Gold blended with copper and silver to prevent scratching.</p>
+                            <p><strong>Lustre:</strong> Mirrors are polished manually using micro-cloths for over 48 hours per case.</p>
+                            <p><strong>Sustainability:</strong> 100% ethically sourced and traceable recycled gold.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. BESTSELLER PRODUCT SPOTLIGHT -->
+        <section id="spotlight" class="spotlight-section">
+            <div class="container">
+                <div class="section-header scroll-reveal-up">
+                    <span class="section-subtitle">THE ICONIC PIECE</span>
+                    <h2 class="section-title">THE VELORA MASTER CHRONOGRAPH</h2>
+                </div>
+
+                <div class="spotlight-grid">
+                    <div class="spotlight-media-container scroll-reveal-fade">
+                        <div class="spotlight-main-image-wrapper">
+                            <img src="assets/bestseller_gold.png" alt="VELORA Master Chronograph Gold" id="spotlightMainImg" class="spotlight-main-img">
+                            <div class="spotlight-reflection-overlay"></div>
+                        </div>
+                        <div class="spotlight-gallery">
+                            <button class="gallery-thumb active" onclick="changeSpotlightImage('gold', this)" aria-label="View Gold Edition">
+                                <img src="assets/bestseller_gold.png" alt="Gold Thumbnail">
+                            </button>
+                            <button class="gallery-thumb" onclick="changeSpotlightImage('silver', this)" aria-label="View Silver Edition">
+                                <img src="assets/bestseller_silver.png" alt="Silver Thumbnail">
+                            </button>
+                            <button class="gallery-thumb" onclick="changeSpotlightImage('rose', this)" aria-label="View Rose Gold Edition">
+                                <img src="assets/bestseller_rose.png" alt="Rose Gold Thumbnail">
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="spotlight-info scroll-reveal-up">
+                        <span class="spotlight-tag">BESTSELLER</span>
+                        <h3 class="spotlight-title" id="spotlightProductTitle">VELORA Master Gold</h3>
+                        <p class="spotlight-price" id="spotlightProductPrice">$24,500</p>
+                        
+                        <p class="spotlight-description">
+                            A showcase of luxury and complication. The Master Chronograph features a meticulously polished bezel, screw-down pushers, and a mechanical self-winding movement certified by the COSC. The layout is optimized for symmetry and legibility under any lighting conditions.
+                        </p>
+
+                        <!-- COLOR SELECTOR -->
+                        <div class="color-selector-container">
+                            <span class="color-selector-label">Finish: <strong id="selectedColorName">Yellow Gold</strong></span>
+                            <div class="color-bubbles">
+                                <button class="color-bubble bubble-gold active" onclick="selectSpotlightColor('gold', this)" aria-label="Select Yellow Gold"></button>
+                                <button class="color-bubble bubble-silver" onclick="selectSpotlightColor('silver', this)" aria-label="Select Silver"></button>
+                                <button class="color-bubble bubble-rose" onclick="selectSpotlightColor('rose', this)" aria-label="Select Rose Gold"></button>
+                            </div>
+                        </div>
+
+                        <!-- FEATURES LIST -->
+                        <ul class="spotlight-features">
+                            <li>
+                                <svg viewBox="0 0 24 24" width="18" height="18" stroke="var(--accent)" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <span>Hand-wound Swiss Calibre V-88 chronometer</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" width="18" height="18" stroke="var(--accent)" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <span>Anti-reflective double-domed sapphire crystal</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" width="18" height="18" stroke="var(--accent)" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <span>Water-resistant to 100 meters (10 ATM)</span>
+                            </li>
+                            <li>
+                                <svg viewBox="0 0 24 24" width="18" height="18" stroke="var(--accent)" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <span>5-year international luxury warranty included</span>
+                            </li>
+                        </ul>
+
+                        <!-- CTA BUTTONS -->
+                        <div class="spotlight-actions">
+                            <button class="btn btn-primary" id="addSpotlightToCart">Add to Collection</button>
+                            <button class="btn btn-secondary" id="bookViewingBtnSpotlight">Book Private Viewing</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. BRAND STORY SECTION -->
+        <section id="heritage" class="story-section">
+            <div class="container">
+                <div class="section-header scroll-reveal-up">
+                    <span class="section-subtitle">THE VELORA HERITAGE</span>
+                    <h2 class="section-title">THE LEGACY OF PRECISION</h2>
+                    <p class="section-description">A century and a half of family-owned independence, challenging boundaries to define what a watch can be.</p>
+                </div>
+
+                <div class="timeline">
+                    <!-- Timeline item 1 -->
+                    <div class="timeline-item scroll-reveal-up">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-year">1876</span>
+                            <h3 class="timeline-title">The Inception</h3>
+                            <p class="timeline-text">Aurelius Velora establishes the first watchmaking workshop in the Swiss Valley of Saint-Imier, dedicating his life to manual escapements.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline item 2 -->
+                    <div class="timeline-item scroll-reveal-up delay-1">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-year">1924</span>
+                            <h3 class="timeline-title">The First Chronometer</h3>
+                            <p class="timeline-text">Velora introduces the ultra-thin calibre to the naval observatory, winning first place for accuracy under extreme pressure variance.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline item 3 -->
+                    <div class="timeline-item scroll-reveal-up">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-year">1969</span>
+                            <h3 class="timeline-title">Mechanical Independence</h3>
+                            <p class="timeline-text">While the quartz crisis shakes Swiss watchmaking, Velora doubles down on mechanical complexity, launching the skeletonized tourbillon series.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline item 4 -->
+                    <div class="timeline-item scroll-reveal-up delay-1">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-year">Present</span>
+                            <h3 class="timeline-title">The Future of Space and Time</h3>
+                            <p class="timeline-text">Introducing Grade 5 Titanium alloys and aerospace materials, crafting contemporary luxury timepieces for collectors globally.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. CUSTOMER TESTIMONIALS -->
+        <section id="testimonials" class="testimonials-section">
+            <div class="container">
+                <div class="section-header scroll-reveal-up">
+                    <span class="section-subtitle">THE CONNOISSEURS</span>
+                    <h2 class="section-title">THE COLLECTOR'S VERDICT</h2>
+                </div>
+
+                <!-- CAROUSEL -->
+                <div class="testimonials-carousel-container scroll-reveal-fade">
+                    <div class="testimonials-track" id="testimonialsTrack">
+                        <!-- Slide 1 -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-rating">
+                                <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                            </div>
+                            <p class="testimonial-text">"The Skeleton Tourbillon is a structural work of art. The way light passes through the gears is mesmerizing. Velora has created something that rivals watches four times the price."</p>
+                            <div class="testimonial-author">
+                                <span class="author-name">Sir Charles Vance</span>
+                                <span class="author-title">Bespoke Collector, London</span>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-rating">
+                                <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                            </div>
+                            <p class="testimonial-text">"My Master Gold Chronograph is the perfect weight. Heavy yet comfortable on the wrist. I wear it daily, and the precision has not drifted a single second in months."</p>
+                            <div class="testimonial-author">
+                                <span class="author-name">Alejandro Ruiz</span>
+                                <span class="author-title">Yacht Club Commodore, Monaco</span>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-rating">
+                                <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+                            </div>
+                            <p class="testimonial-text">"The titanium alloy is extraordinarily lightweight. It feels like wearing silk on the wrist, yet it remains scratch-free despite heavy wear during golf and sailing."</p>
+                            <div class="testimonial-author">
+                                <span class="author-name">Dr. Helen Cho</span>
+                                <span class="author-title">Aerospace Engineering Executive, Seoul</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Carousel Controls -->
+                    <div class="carousel-controls">
+                        <button class="carousel-btn btn-prev" id="carouselPrevBtn" aria-label="Previous Testimonial">
+                            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                        </button>
+                        <div class="carousel-dots" id="carouselDots">
+                            <span class="dot active"></span>
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                        </div>
+                        <button class="carousel-btn btn-next" id="carouselNextBtn" aria-label="Next Testimonial">
+                            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. VIDEO SHOWCASE SECTION -->
+        <section id="video" class="video-section">
+            <div class="container">
+                <div class="video-container scroll-reveal-fade">
+                    <!-- Overlay Play State -->
+                    <div class="video-overlay" id="videoOverlay">
+                        <div class="video-overlay-gradient"></div>
+                        <div class="video-overlay-content">
+                            <button class="play-btn" id="playBtn" aria-label="Play Promotional Film">
+                                <svg viewBox="0 0 24 24" width="36" height="36" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                            </button>
+                            <h3 class="video-overlay-title">VELORA: THE MOTION OF TIME</h3>
+                            <p class="video-overlay-desc">A cinematic journey inside our Swiss foundry. (1:45)</p>
+                        </div>
+                    </div>
+                    
+                    <!-- We'll simulate a luxury video using HTML5 elements or a beautiful CSS loop -->
+                    <video class="promo-video" id="promoVideo" loop muted playsinline poster="assets/parallax_watch.png">
+                        <source src="" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+        </section>
+
+        <!-- 11. LIMITED EDITION SECTION -->
+        <section id="limited-edition" class="limited-section">
+            <div class="container">
+                <div class="limited-card scroll-reveal-up">
+                    <div class="limited-grid">
+                        <div class="limited-info">
+                            <span class="limited-tag">LIMITED RELEASE</span>
+                            <h2 class="limited-title">THE CALIBRE SPECTRUM</h2>
+                            <p class="limited-text">Only 99 numbered pieces will ever be created. Hand-carved aventurine dial, black polished ceramic casing, and gold micro-rotor. Reserve your build number now.</p>
+                            
+                            <!-- Timer -->
+                            <div class="timer-container">
+                                <span class="timer-label">Reservations Close In:</span>
+                                <div class="timer-grid" id="countdownTimer">
+                                    <div class="timer-block">
+                                        <span class="timer-num" id="days">02</span>
+                                        <span class="timer-unit">Days</span>
+                                    </div>
+                                    <div class="timer-block">
+                                        <span class="timer-num" id="hours">14</span>
+                                        <span class="timer-unit">Hrs</span>
+                                    </div>
+                                    <div class="timer-block">
+                                        <span class="timer-num" id="minutes">45</span>
+                                        <span class="timer-unit">Min</span>
+                                    </div>
+                                    <div class="timer-block">
+                                        <span class="timer-num" id="seconds">08</span>
+                                        <span class="timer-unit">Sec</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="limited-form-container">
+                            <h3 class="form-title">Request Allocation</h3>
+                            <p class="form-subtitle">VELORA concierge will contact you within 24 hours.</p>
+                            <form id="reservationForm" class="reservation-form">
+                                <div class="form-group">
+                                    <input type="text" id="resName" name="name" class="form-input" placeholder="Full Name" required>
+                                </div>
+                                <div class="form-group">
+                                    <input type="email" id="resEmail" name="email" class="form-input" placeholder="Email Address" required>
+                                </div>
+                                <div class="form-group">
+                                    <select id="resModel" name="model" class="form-input form-select" required>
+                                        <option value="" disabled selected>Select Edition</option>
+                                        <option value="spectrum-gold">Calibre Spectrum Gold (#01 - #33)</option>
+                                        <option value="spectrum-obsidian">Calibre Spectrum Obsidian (#34 - #66)</option>
+                                        <option value="spectrum-sapphire">Calibre Spectrum Sapphire (#67 - #99)</option>
+                                    </select>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-block">Submit Allocation Request</button>
+                                <span class="form-note">Allocation subject to availability and collector status.</span>
+                            </form>
+                            <div id="reservationSuccess" class="form-success-msg">
+                                <svg viewBox="0 0 24 24" width="48" height="48" stroke="var(--accent)" stroke-width="1.5" fill="none"><circle cx="12" cy="12" r="10"></circle><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                                <h4>Request Submitted</h4>
+                                <p>Your personal horology specialist will contact you shortly to confirm build availability.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 12. FAQ SECTION -->
+        <section id="faq" class="faq-section">
+            <div class="container">
+                <div class="section-header scroll-reveal-up">
+                    <span class="section-subtitle">FAQ</span>
+                    <h2 class="section-title">COLLECTOR ENQUIRIES</h2>
+                </div>
+
+                <div class="faq-container">
+                    <!-- FAQ 1 -->
+                    <div class="faq-item scroll-reveal-up" onclick="toggleFaq(this)">
+                        <div class="faq-question">
+                            <h3>How can I purchase a limited edition VELORA?</h3>
+                            <span class="faq-toggle-icon"></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Limited edition pieces are initially offered to our established collectors before general allocation. To apply for an available allocation, submit the Allocation Request form above or call our Geneva customer concierge directly. Each watch features engraved serial identification numbers representing its unique build sequence.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 2 -->
+                    <div class="faq-item scroll-reveal-up" onclick="toggleFaq(this)">
+                        <div class="faq-question">
+                            <h3>What is the duration of the international warranty?</h3>
+                            <span class="faq-toggle-icon"></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Every VELORA timepiece is backed by a 5-year comprehensive international warranty. This covers any manufacturing defects, movement inaccuracies outside specifications, and glass or bezel integrity under normal wear. Regular servicing is recommended every 4-5 years in our certified service centers.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 3 -->
+                    <div class="faq-item scroll-reveal-up" onclick="toggleFaq(this)">
+                        <div class="faq-question">
+                            <h3>Are your movements fully automatic or manual wound?</h3>
+                            <span class="faq-toggle-icon"></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Our watch collections feature both automatic self-winding calibres and manual mechanical movements. The Chrono-Titanium and Ocean Diver utilize automatic calibres with weighted oscillating rotors. Our tourbillon skeleton models are manually wound movements to allow unobstructed viewing of the gears from both the front dial and case-back glass.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 4 -->
+                    <div class="faq-item scroll-reveal-up" onclick="toggleFaq(this)">
+                        <div class="faq-question">
+                            <h3>Do you ship internationally and what are the custom clearances?</h3>
+                            <span class="faq-toggle-icon"></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We provide complimentary, fully insured overnight shipping globally via specialized luxury couriers. All packages require a direct signature upon receipt. Custom clearance documentation and import duties are covered directly by VELORA so your shipment arrives seamlessly without additional local fees.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 13. NEWSLETTER SECTION -->
+        <section class="newsletter-section">
+            <div class="container">
+                <div class="newsletter-box scroll-reveal-fade">
+                    <span class="newsletter-tag">EXCLUSIVE ACCESS</span>
+                    <h2 class="newsletter-title">BECOME AN INSIDER</h2>
+                    <p class="newsletter-desc">Subscribe to receive priority allocation notices, new calibre announcements, and invitations to private collector previews in your region.</p>
+                    
+                    <form id="newsletterForm" class="newsletter-form">
+                        <div class="newsletter-input-group">
+                            <input type="email" id="newsEmail" class="form-input" placeholder="Your Email Address" required>
+                            <button type="submit" class="btn btn-primary">Join Club</button>
+                        </div>
+                    </form>
+                    <div id="newsletterSuccess" class="newsletter-success">
+                        <p>Welcome to the circle. A confirmation letter has been dispatched to your inbox.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 14. FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="#" class="footer-logo">VELORA</a>
+                <p class="footer-about">Crafting mechanical wonders that balance Swiss heritage with aerospace materials. Elevating timekeeping to an absolute art.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="YouTube">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Pinterest">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-title">Collections</h4>
+                <ul class="footer-links">
+                    <li><a href="#collections">Skeleton Tourbillon</a></li>
+                    <li><a href="#collections">Chrono-Titanium</a></li>
+                    <li><a href="#collections">Classic Platinum</a></li>
+                    <li><a href="#collections">Sub-Ceramic</a></li>
+                    <li><a href="#collections">Bespoke Commissions</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-title">Company</h4>
+                <ul class="footer-links">
+                    <li><a href="#heritage">Our History</a></li>
+                    <li><a href="#materials">Materials Lab</a></li>
+                    <li><a href="#">Servicing & Repairs</a></li>
+                    <li><a href="#">Geneva Boutique</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-title">Contact</h4>
+                <p class="footer-contact-info">VELORA SA</p>
+                <p class="footer-contact-info">Rue du Rhône 42, 1204</p>
+                <p class="footer-contact-info">Geneva, Switzerland</p>
+                <p class="footer-contact-info">Phone: +41 22 555 0190</p>
+                <p class="footer-contact-info">Email: concierge@velora.com</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom container">
+            <p class="copyright">&copy; 2026 VELORA SA. All rights reserved.</p>
+            <div class="footer-legal">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Accessibility</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- QUICK VIEW MODAL -->
+    <div id="quickViewModal" class="modal-overlay">
+        <div class="modal-card">
+            <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close Modal">
+                <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+            <div class="modal-grid">
+                <div class="modal-image-wrapper">
+                    <img src="" alt="" id="modalImg" class="modal-img">
+                </div>
+                <div class="modal-details">
+                    <span class="modal-subtitle">HAUTE HORLOGERIE</span>
+                    <h3 class="modal-title" id="modalName">Watch Title</h3>
+                    <p class="modal-price" id="modalPrice">$0.00</p>
+                    <p class="modal-desc" id="modalDesc">Detailed description goes here...</p>
+                    
+                    <div class="modal-specs-grid">
+                        <div class="modal-spec-item">
+                            <span class="modal-spec-lbl">Case</span>
+                            <span class="modal-spec-val">Titanium Grade 5</span>
+                        </div>
+                        <div class="modal-spec-item">
+                            <span class="modal-spec-lbl">Movement</span>
+                            <span class="modal-spec-val">Swiss V-22 Escapement</span>
+                        </div>
+                        <div class="modal-spec-item">
+                            <span class="modal-spec-lbl">Diameter</span>
+                            <span class="modal-spec-val">41.5 mm</span>
+                        </div>
+                        <div class="modal-spec-item">
+                            <span class="modal-spec-lbl">Glass</span>
+                            <span class="modal-spec-val">Anti-Scratch Sapphire</span>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary btn-block" id="modalAddToCartBtn">Add to Collection</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CART SIDE DRAWER -->
+    <div id="cartDrawer" class="drawer-overlay">
+        <div class="cart-drawer">
+            <div class="drawer-header">
+                <h3 class="drawer-title">Your Collection</h3>
+                <button class="drawer-close-btn" id="cartCloseBtn" aria-label="Close Cart">
+                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                </button>
+            </div>
+            
+            <!-- Empty Cart State -->
+            <div id="cartEmptyState" class="cart-empty-state">
+                <svg viewBox="0 0 24 24" width="64" height="64" stroke="rgba(255,255,255,0.15)" stroke-width="1.5" fill="none"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                <p>Your vault is empty</p>
+                <button class="btn btn-secondary" id="cartShopBtn">Explore Catalog</button>
+            </div>
+
+            <!-- Cart Items List -->
+            <div id="cartItemsList" class="cart-items-list">
+                <!-- Items dynamically injected here -->
+            </div>
+
+            <!-- Cart Footer -->
+            <div id="cartFooter" class="cart-footer">
+                <div class="cart-summary-row">
+                    <span>Insured Subtotal</span>
+                    <span class="cart-subtotal" id="cartSubtotal">$0.00</span>
+                </div>
+                <p class="cart-shipping-notice">Complimentary insured overnight courier shipping and customs handling included.</p>
+                <button class="btn btn-primary btn-block" id="checkoutBtn">Secure Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- PRIVATE VIEWING BOOKING MODAL -->
+    <div id="bookingModal" class="modal-overlay">
+        <div class="modal-card booking-card">
+            <button class="modal-close-btn" id="bookingCloseBtn" aria-label="Close Modal">
+                <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+            <h3 class="modal-title text-center">Schedule a Private Viewing</h3>
+            <p class="modal-subtitle text-center">Arrange an exclusive showcase in one of our global boutiques or a secure courier viewing.</p>
+            
+            <form id="bookingForm" class="reservation-form">
+                <div class="form-group">
+                    <input type="text" class="form-input" placeholder="Full Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" class="form-input" placeholder="Email Address" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" class="form-input" placeholder="Phone Number" required>
+                </div>
+                <div class="form-group">
+                    <select class="form-input form-select" required>
+                        <option value="" disabled selected>Boutique Location</option>
+                        <option value="geneva">Geneva Boutique (Rue du Rhône)</option>
+                        <option value="london">London Salon (Bond Street)</option>
+                        <option value="nyc">New York Showroom (Fifth Ave)</option>
+                        <option value="tokyo">Tokyo Lounge (Ginza)</option>
+                        <option value="virtual">Secure Virtual Showroom</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <input type="date" class="form-input" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Book Invitation</button>
+            </form>
+            <div id="bookingSuccess" class="form-success-msg">
+                <svg viewBox="0 0 24 24" width="48" height="48" stroke="var(--accent)" stroke-width="1.5" fill="none"><circle cx="12" cy="12" r="10"></circle><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                <h4>Private Viewing Requested</h4>
+                <p>We are honored to show you our collection. A concierge representative will call you directly to finalize your VIP invitation.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>

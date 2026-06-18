@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Boutiques | VELORA Swiss Haute Horlogerie</title>
+    <meta name="description" content="Schedule a private viewing at a VELORA boutique in Geneva, London, New York, or Tokyo. Arrange virtual consultations and register bespoke commissions.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Outfit:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Custom Contact & Boutique Page Styling */
+        .contact-hero {
+            padding: 8rem 0 3rem 0;
+            background: linear-gradient(180deg, rgba(10, 10, 10, 0.8) 0%, rgba(0, 0, 0, 1) 100%);
+            border-bottom: 1px solid var(--divider);
+            text-align: center;
+        }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.1fr;
+            gap: 5rem;
+            align-items: flex-start;
+            margin-bottom: 6rem;
+        }
+        .boutiques-column {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        .boutique-card {
+            border: 1px solid var(--divider);
+            background-color: var(--card-bg);
+            padding: 1.8rem;
+            cursor: pointer;
+            transition: var(--transition-premium);
+            position: relative;
+        }
+        .boutique-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--glass-reflection);
+            opacity: 0;
+            transition: var(--transition-premium);
+        }
+        .boutique-card:hover {
+            border-color: rgba(255, 255, 255, 0.25);
+            background-color: var(--card-bg-hover);
+        }
+        .boutique-card.active {
+            border-color: var(--accent);
+            background-color: rgba(212, 175, 55, 0.03);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+        }
+        .boutique-card:hover::before {
+            opacity: 1;
+        }
+        .boutique-city {
+            font-family: 'Cinzel', serif;
+            font-size: 1.25rem;
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+        }
+        .boutique-name {
+            font-size: 0.95rem;
+            font-weight: 500;
+            margin-bottom: 0.8rem;
+            letter-spacing: 0.05em;
+        }
+        .boutique-preview-info {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            line-height: 1.5;
+            font-weight: 300;
+        }
+        .map-interactive-box {
+            border: 1px solid var(--divider);
+            background-color: var(--bg-secondary);
+            margin-top: 2rem;
+            padding: 2.2rem;
+        }
+        .map-info-box {
+            transition: opacity 0.3s ease;
+        }
+        .map-label {
+            font-size: 0.72rem;
+            color: var(--text-muted);
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            margin-bottom: 0.4rem;
+            display: block;
+        }
+        .map-value {
+            font-size: 0.95rem;
+            color: var(--text-primary);
+            margin-bottom: 1.2rem;
+            font-weight: 400;
+            line-height: 1.5;
+        }
+        .map-value:last-child {
+            margin-bottom: 0;
+        }
+
+        @media (max-width: 992px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- PREMIUM LOADING OVERLAY -->
+    <div id="loader" class="loader-overlay">
+        <div class="loader-content">
+            <h1 class="loader-logo">VELORA</h1>
+            <div class="loader-bar-container">
+                <div class="loader-bar"></div>
+            </div>
+            <p class="loader-text">Swiss Horology • Support Desk</p>
+        </div>
+    </div>
+
+    <!-- HEADER / STICKY NAVBAR -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo" id="navLogo">VELORA</a>
+            
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="collections.html" class="nav-link">Collections</a>
+                <a href="about.html" class="nav-link">Heritage</a>
+                <a href="about.html#materials" class="nav-link">Technology</a>
+                <a href="index.html#limited-edition" class="nav-link">Limited Editions</a>
+                <a href="contact.html" class="nav-link active" style="color: var(--accent);">Support</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="nav-btn-icon" id="searchBtn" aria-label="Search Collection">
+                    <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                </button>
+                <button class="nav-btn-icon" id="cartToggle" aria-label="Open Cart">
+                    <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+                <button class="nav-btn-icon mobile-menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                    <span class="bar bar-1"></span>
+                    <span class="bar bar-2"></span>
+                    <span class="bar bar-3"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MOBILE NAVIGATION MENU -->
+    <div class="mobile-nav" id="mobileNav">
+        <div class="mobile-nav-content">
+            <a href="index.html" class="mobile-nav-link">Home</a>
+            <a href="collections.html" class="mobile-nav-link">Collections</a>
+            <a href="about.html" class="mobile-nav-link">Heritage</a>
+            <a href="about.html#materials" class="mobile-nav-link">Technology</a>
+            <a href="index.html#limited-edition" class="mobile-nav-link">Limited Editions</a>
+            <a href="contact.html" class="mobile-nav-link">Support</a>
+            <button class="btn btn-primary btn-block" id="bookViewingBtnMobile">Book Private Viewing</button>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <!-- CONTACT HERO -->
+        <section class="contact-hero">
+            <div class="container">
+                <span class="section-subtitle">VIP SERVICES</span>
+                <h1 class="section-title">CONCIERGE & ATELIERS</h1>
+                <p class="section-description" style="max-width: 650px; margin: 0 auto;">
+                    We are dedicated to providing an absolute luxury purchasing experience. Reach our global concierge team or reserve a private showing at one of our international salons.
+                </p>
+            </div>
+        </section>
+
+        <!-- CONTACT & DIRECTORY SECTION -->
+        <section class="contact-section" style="padding: 4rem 0;">
+            <div class="container contact-grid">
+                
+                <!-- Left: Boutique Selector -->
+                <div class="boutiques-column scroll-reveal-fade">
+                    <h2 class="section-title" style="text-align: left; font-size: 1.6rem; margin-bottom: 2rem;">OUR BOUTIQUES</h2>
+                    
+                    <!-- Geneva -->
+                    <div class="boutique-card active" 
+                         data-name="Rue du Rhône Salon"
+                         data-address="Rue du Rhône 42, 1204 Geneva, Switzerland"
+                         data-phone="+41 22 555 0190"
+                         data-hours="Mon - Fri: 10:00 AM - 6:30 PM | Sat: 10:00 AM - 5:00 PM">
+                        <h3 class="boutique-city">Geneva</h3>
+                        <p class="boutique-name">Rue du Rhône Salon</p>
+                        <p class="boutique-preview-info">Rue du Rhône 42 • +41 22 555 0190</p>
+                    </div>
+
+                    <!-- London -->
+                    <div class="boutique-card" 
+                         data-name="Mayfair Lounge"
+                         data-address="Mayfair Square 7, London W1J 8AJ, United Kingdom"
+                         data-phone="+44 20 7946 0958"
+                         data-hours="Mon - Sat: 10:00 AM - 6:00 PM | Sun: Appointment Only">
+                        <h3 class="boutique-city">London</h3>
+                        <p class="boutique-name">Mayfair Lounge</p>
+                        <p class="boutique-preview-info">Mayfair Square 7 • +44 20 7946 0958</p>
+                    </div>
+
+                    <!-- New York -->
+                    <div class="boutique-card" 
+                         data-name="Fifth Avenue Atrium"
+                         data-address="Fifth Avenue 742, New York, NY 10019, USA"
+                         data-phone="+1 212 555 0177"
+                         data-hours="Mon - Sat: 10:00 AM - 6:00 PM | Sun: 12:00 PM - 5:00 PM">
+                        <h3 class="boutique-city">New York</h3>
+                        <p class="boutique-name">Fifth Avenue Atrium</p>
+                        <p class="boutique-preview-info">Fifth Avenue 742 • +1 212 555 0177</p>
+                    </div>
+
+                    <!-- Tokyo -->
+                    <div class="boutique-card" 
+                         data-name="Ginza Atelier"
+                         data-address="Ginza Chome 3-10, Chuo City, Tokyo 104-0061, Japan"
+                         data-phone="+81 3 5555 0144"
+                         data-hours="Daily: 11:00 AM - 7:00 PM">
+                        <h3 class="boutique-city">Tokyo</h3>
+                        <p class="boutique-name">Ginza Atelier</p>
+                        <p class="boutique-preview-info">Ginza Chome 3-10 • +81 3 5555 0144</p>
+                    </div>
+
+                    <!-- Interactive Mock Map Details -->
+                    <div class="map-interactive-box">
+                        <div class="map-info-box">
+                            <span class="map-label">Selected Atelier</span>
+                            <p class="map-value" id="selectedBoutiqueAddress" style="font-family: 'Cinzel', serif; font-size: 1.1rem; color: var(--accent);">Rue du Rhône 42, 1204 Geneva, Switzerland</p>
+                            
+                            <span class="map-label">Direct Line</span>
+                            <p class="map-value" id="selectedBoutiquePhone">+41 22 555 0190</p>
+                            
+                            <span class="map-label">Opening Hours</span>
+                            <p class="map-value" id="selectedBoutiqueHours">Mon - Fri: 10:00 AM - 6:30 PM | Sat: 10:00 AM - 5:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Schedule Form -->
+                <div class="limited-form-container scroll-reveal-up" style="border-color: var(--divider);">
+                    <h2 class="form-title">REQUEST PRIVATE SALON VIEWING</h2>
+                    <p class="form-subtitle">Arrange an in-person viewing inside our private VIP lounges or coordinate a live-video interactive showroom walkthrough with a dedicated timepiece specialist.</p>
+                    
+                    <form class="reservation-form" id="bookingForm">
+                        <div class="form-group">
+                            <input type="text" class="form-input" placeholder="FULL NAME" required aria-label="Full Name">
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-input" placeholder="EMAIL ADDRESS" required aria-label="Email Address">
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" class="form-input" placeholder="PHONE NUMBER" required aria-label="Phone Number">
+                        </div>
+                        <div class="form-group">
+                            <select class="form-input form-select" required aria-label="Select Boutique Location">
+                                <option value="" disabled selected>CHOOSE SALON / VIEWING TYPE</option>
+                                <option value="geneva">Geneva (Rue du Rhône)</option>
+                                <option value="london">London (Mayfair Lounge)</option>
+                                <option value="newyork">New York (Fifth Ave Atrium)</option>
+                                <option value="tokyo">Tokyo (Ginza Atelier)</option>
+                                <option value="virtual">Virtual Interactive Video Showroom</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <input type="date" class="form-input" required aria-label="Preferred Date">
+                        </div>
+                        <div class="form-group">
+                            <select class="form-input form-select" required aria-label="Preferred Time">
+                                <option value="" disabled selected>PREFERRED TIME WINDOW</option>
+                                <option value="morning">Morning (10:00 AM - 12:00 PM)</option>
+                                <option value="afternoon">Afternoon (12:00 PM - 3:00 PM)</option>
+                                <option value="evening">Late Afternoon (3:00 PM - 6:00 PM)</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Submit Viewing Request</button>
+                        <span class="form-note">Private invitations are subject to boutique calendar verification.</span>
+                    </form>
+
+                    <div class="form-success-msg" id="bookingSuccess">
+                        <svg viewBox="0 0 24 24" width="48" height="48" stroke="var(--accent)" stroke-width="1.5" fill="none"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                        <h4>INVITATION REQUEST SENT</h4>
+                        <p>Your request has been routed to our global desk. A client advisor will contact you within 2 hours to confirm your private salon reservation.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- FAQ ACCORDION -->
+        <section class="faq-section" id="faq">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">COLLECTOR SERVICES</span>
+                    <h2 class="section-title">COMMON INQUIRIES</h2>
+                </div>
+
+                <div class="faq-container">
+                    <!-- FAQ 1 -->
+                    <div class="faq-item active" onclick="toggleFaq(this)">
+                        <div class="faq-question">
+                            <h3>How do I reserve a limited edition watch?</h3>
+                            <span class="faq-toggle-icon"></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>To reserve an allocation of a limited edition calibre, please request a reservation form through our site or call our Geneva concierge directly. Allocations are confirmed individually, taking into account request chronology and previous collection acquisitions.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 2 -->
+                    <div class="faq-item" onclick="toggleFaq(this)">
+                        <div class="faq-question">
+                            <h3>What is the duration of the VELORA warranty?</h3>
+                            <span class="faq-toggle-icon"></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>All VELORA calibres are covered by our Swiss International warranty for a duration of 5 years. This covers all manufacturing calibrations, mechanical defects, and adjustments under ordinary wearing circumstances. Extended lifetime servicing can be activated for custom commissions.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 3 -->
+                    <div class="faq-item" onclick="toggleFaq(this)">
+                        <div class="faq-question">
+                            <h3>How are secure international shipments handled?</h3>
+                            <span class="faq-toggle-icon"></span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>International shipments are fully insured and handled via partner priority armored courier services. The timepiece remains in custom climate-regulated vaults until reaching your selected address, where it is hand-delivered with signature verification requirements.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="footer-logo">VELORA</a>
+                <p class="footer-about">Crafting mechanical wonders that balance Swiss heritage with aerospace materials. Elevating timekeeping to an absolute art.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="YouTube">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Pinterest">
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.5 8.5 0 0 1-7.6-4.7 8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-title">Collections</h4>
+                <ul class="footer-links">
+                    <li><a href="product.html">Skeleton Tourbillon</a></li>
+                    <li><a href="collections.html">Chrono-Titanium</a></li>
+                    <li><a href="collections.html">Classic Platinum</a></li>
+                    <li><a href="collections.html">Sub-Ceramic</a></li>
+                    <li><a href="contact.html">Bespoke Commissions</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-title">Company</h4>
+                <ul class="footer-links">
+                    <li><a href="about.html#heritage">Our History</a></li>
+                    <li><a href="about.html#materials">Materials Lab</a></li>
+                    <li><a href="#">Servicing & Repairs</a></li>
+                    <li><a href="contact.html">Geneva Boutique</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 class="footer-title">Contact</h4>
+                <p class="footer-contact-info">VELORA SA</p>
+                <p class="footer-contact-info">Rue du Rhône 42, 1204</p>
+                <p class="footer-contact-info">Geneva, Switzerland</p>
+                <p class="footer-contact-info">Phone: +41 22 555 0190</p>
+                <p class="footer-contact-info">Email: concierge@velora.com</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom container">
+            <p class="copyright">&copy; 2026 VELORA SA. All rights reserved.</p>
+            <div class="footer-legal">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Accessibility</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GLOBAL CART DRAWER OVERLAY -->
+    <div id="cartDrawer" class="drawer-overlay">
+        <div class="cart-drawer">
+            <div class="drawer-header">
+                <h3 class="drawer-title">COLLECTION CART</h3>
+                <button class="drawer-close-btn" id="cartCloseBtn" aria-label="Close Cart">
+                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                </button>
+            </div>
+
+            <!-- Empty state -->
+            <div class="cart-empty-state" id="cartEmptyState">
+                <svg viewBox="0 0 24 24" width="48" height="48" stroke="var(--accent)" stroke-width="1" fill="none"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                <p>Atelier Cart Empty</p>
+                <button class="btn btn-secondary" id="cartShopBtn">Explore Masterpieces</button>
+            </div>
+
+            <!-- Cart Items List -->
+            <div class="cart-items-list" id="cartItemsList" style="display: none;">
+                <!-- Dynamically filled by JS -->
+            </div>
+
+            <!-- Cart Footer -->
+            <div class="cart-footer" id="cartFooter" style="display: none;">
+                <div class="cart-summary-row">
+                    <span>Subtotal:</span>
+                    <span class="cart-subtotal" id="cartSubtotal">$0</span>
+                </div>
+                <p class="cart-shipping-notice">Complimentary priority armored courier delivery included globally.</p>
+                <button class="btn btn-primary btn-block" id="checkoutBtn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
